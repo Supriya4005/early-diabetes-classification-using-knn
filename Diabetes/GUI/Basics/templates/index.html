@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <title>Home page</title>
+
+  <style>
+    .center {
+      position: absolute;
+      text-align: center;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: rgb(21, 36, 86);
+    }
+  </style>
+</head>
+
+
+<body class="center">
+
+  <h1 style="color:rgb(38, 151, 63); font-weight: 700;">
+    <i class="fas fa-ship"></i> DIABETES CLASSIFICATION
+  </h1>
+
+  <p style="color:rgb(11, 181, 207); font-weight: 700;">
+    Can a patient with the given information have diagnosis or not?
+  </p>
+
+  <form action="result">
+    {% csrf_token %}
+
+    <div class="form-group">
+      <input class="form-control" placeholder="Age" required type="text" name="Age">
+    </div>
+
+
+    <div class="form-group">
+      <input class="form-control" placeholder="Gender" required type="text" name="Gender_n">
+    </div>
+
+
+    <div class="form-group">
+      <input class="form-control" placeholder="BMI" required type="text" name="BMI">
+    </div>
+
+
+    <div class="form-group">
+      <input class="form-control" placeholder="Blood_Pressure" required type="text" name="Blood_Pressure_n">
+    </div>
+
+
+    <div class="form-group">
+      <input class="form-control" placeholder="FBS" type="text" required name="FBS">
+    </div>
+
+
+    <div class="form-group">
+      <input class="form-control" placeholder="HbAc" required type="text" name="HbAc_n">
+    </div>
+
+    <div class="form-group">
+      <input class="form-control" placeholder="Family_History_of_Diabetes" required type="text" name="Family_History_of_Diabetes_n">
+    </div>
+
+
+    <div class="form-group">
+      <input class="form-control" placeholder="Smoking" required type="text" name="Smoking_n">
+    </div>
+ <div class="form-group">
+      <input class="form-control" placeholder="Diet" required type="text" name="Diet_n">
+    </div>
+ <div class="form-group">
+      <input class="form-control" placeholder="Exercise" required type="text" name="Exercise_n">
+    </div>
+
+
+    
+
+    <input class="btn btn-primary btn-lg btn-block" type="submit" value='Predict'>
+
+  </form>
+</body>
+
+</html>
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diabetes Classification</title>
+</head>
+<body>
+    <h1>Diabetes Prediction</h1>
+    <form action="{% url 'result' %}" method="get">
+        {% csrf_token %}
+        <label for="Age">Age:</label>
+        <input type="number" name="Age" required><br>
+
+        <label for="Gender">Gender:</label>
+        <select name="Gender" required>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select><br>
+
+        <label for="BMI">BMI:</label>
+        <input type="number" name="BMI" required><br>
+
+        <label for="BloodPressure">Blood Pressure:</label>
+        <select name="BloodPressure" required>
+            <option value="Normal">Normal</option>
+            <option value="High">High</option>
+        </select><br>
+
+        <label for="FBS">Fasting Blood Sugar (FBS):</label>
+        <input type="number" name="FBS" required><br>
+
+        <label for="HbA1c">HbA1c:</label>
+        <input type="number" step="0.1" name="HbA1c" required><br>
+
+        <label for="FamilyHistoryofDiabetes">Family History of Diabetes:</label>
+        <select name="FamilyHistoryofDiabetes" required>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+        </select><br>
+
+        <label for="Smoking">Smoking:</label>
+        <select name="Smoking" required>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+        </select><br>
+
+        <label for="Diet">Diet:</label>
+        <select name="Diet" required>
+            <option value="Healthy">Healthy</option>
+            <option value="Unhealthy">Unhealthy</option>
+        </select><br>
+
+        <label for="Exercise">Exercise:</label>
+        <select name="Exercise" required>
+            <option value="Regular">Regular</option>
+            <option value="Irregular">Irregular</option>
+        </select><br>
+
+        <button type="submit">Predict</button>
+    </form>
+</body>
+</html> -->
